@@ -17,6 +17,6 @@ You may obtain a copy of the License at [http://www.apache.org/licenses/LICENSE-
 
 # See also
 
-* [WS CXF EXT download page](http://jxsd-generator.github.io/jxsd-generator/)
+* [JXSDGenerator download page](http://jxsd-generator.github.io/jxsd-generator/)
 * [Getting started](https://github.com/jxsd-generator/jxsd-generator/wiki/Getting-started)
 * [Contributions](https://github.com/jxsd-generator/jxsd-generator/wiki/Contributions)
