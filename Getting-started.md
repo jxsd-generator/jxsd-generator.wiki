@@ -1,16 +1,11 @@
 # Table of content
 
 * [Table of content](https://github.com/jxsd-generator/jxsd-generator/wiki/Getting-started#table-of-content)
-* [Checkout the project with eclipse](https://github.com/jxsd-generator/jxsd-generator/wiki/Getting-started#checkout-the-project-with-eclipse)
 * [How to use](https://github.com/jxsd-generator/jxsd-generator/wiki/Getting-started#how-to-use)
-
-# Checkout the project with eclipse
-
-See [this page] (https://github.com/jxsd-generator/jxsd-generator/wiki/Contributions).
 
 # How to use
 
-1. Open the project with eclipse or another Java editor
+1. Checkout the project ([with eclipse for example] (https://github.com/jxsd-generator/jxsd-generator/wiki/Contributions))
 2. Change the value of `dir.in` and `dir.out` params in the `src/main/resources/application.properties` file
 3. Run `maven install` command, it will build a fat jar
 4. Push the CSV files and the `version.txt` file in the `dir.in` directory
